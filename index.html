@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0e10" />
+    <meta name="description" content="A personal index of cinematic worlds by D. Rohith. Turn through three game-inspired environments." />
+    <meta property="og:title" content="D. Rohith — World Index" />
+    <meta property="og:description" content="Three distinct horizons. One turn at a time." />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>D. Rohith — World Index</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#worlds">Skip to featured worlds</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="D. Rohith, return to the beginning">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-name">D. ROHITH</span>
+      </a>
+      <div class="header-meta"><span class="status-dot" aria-hidden="true"></span><span>PERSONAL WORLD INDEX</span></div>
+      <a class="header-link" href="#worlds">EXPLORE <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="top">
+      <section class="experience" id="worlds" aria-label="Featured game worlds">
+        <div class="stage-column">
+          <div class="cube-stage">
+            <div class="stage-topline"><span>SELECTED WORLDS</span><span class="live-indicator"><i></i> SIGNAL ACTIVE</span></div>
+            <div class="cube-frame">
+              <div class="orbit orbit-one" aria-hidden="true"></div>
+              <div class="orbit orbit-two" aria-hidden="true"></div>
+              <div class="axis-mark axis-mark-top" aria-hidden="true"></div>
+              <div class="axis-mark axis-mark-bottom" aria-hidden="true"></div>
+              <div class="cube-perspective" id="cube-perspective">
+                <div class="cube" id="world-cube" role="img" aria-label="3D portfolio cube, currently facing Cyberpunk 2077">
+                  <div class="cube-face face-front">
+                    <img src="/manus-storage/public/async-images/asansNc7uKK1BCG6p6hixV/image-1.webp" alt="" aria-hidden="true" />
+                    <span class="face-index">01 — NIGHT CITY</span><span class="face-title">CYBERPUNK<br />2077</span><span class="face-tag">NEON / FUTURE</span>
+                  </div>
+                  <div class="cube-face face-right">
+                    <img src="/manus-storage/public/async-images/asansNc7uKK1BCG6p6hixV/image-2.webp" alt="" aria-hidden="true" />
+                    <span class="face-index">02 — THE FRONTIER</span><span class="face-title">RED DEAD<br />REDEMPTION 2</span><span class="face-tag">DUST / DISTANCE</span>
+                  </div>
+                  <div class="cube-face face-back">
+                    <img src="/manus-storage/public/async-images/asansNc7uKK1BCG6p6hixV/image-3.webp" alt="" aria-hidden="true" />
+                    <span class="face-index">03 — THE QUIET CITY</span><span class="face-title">THE LAST<br />OF US</span><span class="face-tag">GREEN / MEMORY</span>
+                  </div>
+                  <div class="cube-face face-left face-brand" aria-hidden="true">
+                    <span class="brand-face-mark">D<span>·</span>R</span><span class="brand-face-copy">THREE<br />WORLDS<br />IN ROTATION</span><span class="face-tag">D. ROHITH / INDEX</span>
+                  </div>
+                  <div class="cube-cap cube-cap-top" aria-hidden="true"></div>
+                  <div class="cube-cap cube-cap-bottom" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+            <div class="cube-controls">
+              <button class="round-control" id="previous" type="button" aria-label="Show previous world" disabled><span aria-hidden="true">←</span></button>
+              <span class="control-hint"><span>DRAG</span><span class="hint-divider">/</span><span>SCROLL</span><span class="hint-divider">/</span><span>ARROWS</span></span>
+              <button class="round-control" id="next" type="button" aria-label="Show next world"><span aria-hidden="true">→</span></button>
+            </div>
+            <div class="progress-wrap" aria-label="Choose a featured world">
+              <div class="progress-label"><span>CHAPTER</span><span id="chapter-count">01 <b>/</b> 03</span></div>
+              <div class="progress-track" role="group" aria-label="Featured world progress">
+                <button class="progress-step is-active" type="button" data-go="0" aria-label="Show Cyberpunk 2077, chapter 1 of 3" aria-current="step"><span></span></button>
+                <button class="progress-step" type="button" data-go="1" aria-label="Show Red Dead Redemption 2, chapter 2 of 3"><span></span></button>
+                <button class="progress-step" type="button" data-go="2" aria-label="Show The Last of Us, chapter 3 of 3"><span></span></button>
+              </div>
+            </div>
+            <p class="stage-caption">TURN THE OBJECT.<br /><span>ENTER ANOTHER HORIZON.</span></p>
+          </div>
+        </div>
+
+        <div class="chapters" aria-label="Featured worlds">
+          <article class="chapter is-active" id="world-cyberpunk" data-index="0" aria-labelledby="title-cyberpunk">
+            <div class="chapter-content">
+              <div class="chapter-eyebrow"><span class="chapter-number">01</span><span class="eyebrow-line"></span><span>NEON / FUTURE</span></div>
+              <p class="chapter-kicker">A WORLD IN LIGHT</p>
+              <h1 id="title-cyberpunk">Cyberpunk <span>2077</span></h1>
+              <p class="chapter-description">A city engineered to be lived at street level—rain, light and layered ambition, all pulling toward the next block.</p>
+              <button class="discover-button" type="button" data-note="0"><span>OPEN FIELD NOTE</span><span class="discover-arrow" aria-hidden="true">↗</span></button>
+              <div class="chapter-foot"><span>FEATURED WORLD</span><span>01 <b>—</b> 03</span></div>
+            </div>
+          </article>
+          <article class="chapter" id="world-frontier" data-index="1" aria-labelledby="title-frontier">
+            <div class="chapter-content">
+              <div class="chapter-eyebrow"><span class="chapter-number">02</span><span class="eyebrow-line"></span><span>DUST / DISTANCE</span></div>
+              <p class="chapter-kicker">A WORLD WIDE OPEN</p>
+              <h2 id="title-frontier">Red Dead<br /><span>Redemption 2</span></h2>
+              <p class="chapter-description">A last trail west: long miles, a wide-open country, and a frontier still holding on to its horizon.</p>
+              <button class="discover-button" type="button" data-note="1"><span>OPEN FIELD NOTE</span><span class="discover-arrow" aria-hidden="true">↗</span></button>
+              <div class="chapter-foot"><span>FEATURED WORLD</span><span>02 <b>—</b> 03</span></div>
+            </div>
+          </article>
+          <article class="chapter" id="world-lastofus" data-index="2" aria-labelledby="title-lastofus">
+            <div class="chapter-content">
+              <div class="chapter-eyebrow"><span class="chapter-number">03</span><span class="eyebrow-line"></span><span>GREEN / MEMORY</span></div>
+              <p class="chapter-kicker">A WORLD RECLAIMED</p>
+              <h2 id="title-lastofus">The Last<br /><span>of Us</span></h2>
+              <p class="chapter-description">Nature takes the streets back—quiet green reclaiming a city built for speed, leaving room for wonder in the stillness.</p>
+              <button class="discover-button" type="button" data-note="2"><span>OPEN FIELD NOTE</span><span class="discover-arrow" aria-hidden="true">↗</span></button>
+              <div class="chapter-foot"><span>FEATURED WORLD</span><span>03 <b>—</b> 03</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <footer class="site-footer"><span>D. ROHITH <b>·</b> WORLD INDEX</span><span>FEATURED TITLES ARE INSPIRATION REFERENCES. NO AFFILIATION OR AUTHORSHIP IMPLIED.</span><a href="#top">BACK TO TOP ↑</a></footer>
+    </main>
+
+    <dialog class="field-note" id="field-note" aria-labelledby="note-title">
+      <form method="dialog"><button class="dialog-close" aria-label="Close field note">×</button></form>
+      <p class="dialog-eyebrow"><span class="status-dot" aria-hidden="true"></span> FIELD NOTE <span id="note-number">01 / 03</span></p>
+      <h2 id="note-title">Cyberpunk 2077</h2>
+      <p id="note-copy">An inspiration reference: a layered city of neon, rain and restless possibility. Original environment artwork in this index is genre-inspired, not official game art.</p>
+      <p class="dialog-disclaimer">A FEATURED WORLD — NOT A PERSONAL PROJECT CREDIT.</p>
+    </dialog>
+    <p class="sr-only" id="screen-reader-status" aria-live="polite" aria-atomic="true">Cyberpunk 2077, chapter 1 of 3.</p>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
