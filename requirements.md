@@ -18,5 +18,8 @@ Keep Cyberpunk 2077, Red Dead Redemption 2, and The Last of Us as inspiration re
 ## Visual direction
 Blend the cinematic cube stage with the reference portfolio's dark-plum foundation and lavender/pink identity. Keep lavender and rose accents restrained, typography editorial, and the profile sections calm and legible. Branding is D. Rohith, not FaceVision.
 
+## Search and social previews
+Keep the page's meaningful content and metadata in the initial static HTML. Include an accurate title and description, canonical URL on the public portfolio domain, index/follow robots directive, Open Graph and Twitter preview metadata using the local profile portrait, and conservative Schema.org profile/person JSON-LD. Ensure metadata claims only facts represented by the portfolio or user-provided profile. Keep sitemap and robots URLs consistent with the single public root route.
+
 ## Implementation and validation
 Use project-root `architecture.md`, `requirements.md`, and `reference-notes.md`. Keep new profile media local and project-relative. Validate the production build, root/asset HTTP responses, and desktop/mobile preview. Save and publish only this existing cube portfolio project, not the reference site or FaceVision.

@@ -5,12 +5,16 @@
 A standalone static frontend served by a small dependency-free Node development server, with a deterministic file-copy build to `dist`. It needs no account system, backend, database, or external API. The site is one route with `public/manus-routes.json` as its source route manifest. The profile portrait is a local optimized WebP in `public/images/`; game-inspired cube landscapes are served through the site's managed public-media paths.
 
 ### Structure
-- `index.html`: semantic page shell, navigation, cube worlds, profile/about, skills, work, toolkit, contact handoff, and note dialog.
+- `index.html`: semantic page shell, navigation, cube worlds, profile/about, skills, work, toolkit, contact handoff, note dialog, crawler-visible metadata, canonical/social preview tags, and Schema.org JSON-LD.
 - `src/styles.css`: responsive art direction, CSS 3D cube geometry, portfolio sections, motion, and reduced-motion fallback.
 - `src/main.js`: shared active-world state, chapter scrolling, keyboard and pointer input, and field-note dialog behavior.
 - `public/images/`: local profile and brand imagery.
 - `public/manus-routes.json`: route manifest for the root page.
+- `public/sitemap.xml` and `public/robots.txt`: explicit search-discovery documents for the public root route.
 - `scripts/server.mjs` and `scripts/build.mjs`: preview server and static artifact builder.
+
+### Search and share metadata
+The single public route declares the known canonical domain, descriptive title/description, indexable robots directives, Open Graph and Twitter Card values, and a ProfilePage whose main entity is D. Rohith. The existing optimized local portrait is the absolute public preview image. Keep these in initial HTML and only describe facts stated on the page or in the supplied reference. The explicit sitemap and robots file both point to that canonical route.
 
 ## Design
 

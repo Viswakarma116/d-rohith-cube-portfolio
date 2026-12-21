@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/*
+
+Sitemap: https://rohcube-i7chtroo.manus.space/sitemap.xml
